@@ -1,0 +1,13 @@
+* text=auto
+*.py text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.otf binary
+*.ttf binary
+*.ttc binary
+*.png binary
+*.xlcsvpack binary
+UIRes/** -text
+licenses/** -text
+upstream/** -text
